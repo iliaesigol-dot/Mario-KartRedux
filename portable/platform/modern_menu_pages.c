@@ -127,7 +127,7 @@ int mm_page_title(MmCtx *x, int intro)
         return 1;
     }
     /* Title menu: logo shrinks to the top-left, tabs fill the left column. */
-    mm_title_logo(x, mm_x(x, 520.0f), mm_y(x, 176.0f), 0.52f, 1.0f);
+    mm_title_logo(x, mm_x(x, 520.0f), mm_y(x, 176.0f), 0.75f, 1.0f);
     static const char *const labels[4] = {"Single Player", "Multiplayer", "Ghost Exchange", "Options"};
     static const MmIcon icons[4] = {MM_ICON_PERSON, MM_ICON_PEOPLE, MM_ICON_GHOST, MM_ICON_GEAR};
     char badge[16];
