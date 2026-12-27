@@ -67,7 +67,7 @@ static int key_field(PortableSetting field)
 void portable_settings_defaults(PortableSettings *s)
 {
     if(s!=NULL)*s=(PortableSettings){.window_scale=4u,.internal_scale=1u,.aspect_width=240u,.vsync=1u,
-        .master_volume=100u,.steering_deadzone=8000u,
+        .master_volume=100u,.steering_deadzone=8000u,.touch_controls=1u,
         .smooth_3d=1u,.dynamic_camera=1u,.camera_shake=1u,.drift_sparks=1u,.boost_effects=1u,.kart_trails=1u,
         .keys={29u,81u,80u,79u,225u,6u,82u,81u,26u,22u,4u,7u,20u,8u,26u,22u},.pad_buttons={0u,1u,10u,9u}};
 #ifdef __ANDROID__
